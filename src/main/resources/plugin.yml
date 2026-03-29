@@ -1,0 +1,4 @@
+name: IncludeJS
+version: '1.0'
+main: me.junioraww.includeJS.Main
+api-version: '1.21'
